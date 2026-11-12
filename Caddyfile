@@ -35,6 +35,10 @@ jakeactually.com {
 		reverse_proxy localhost:5001
 	}
 
+	handle_path /predicacion/* {
+		try_files predicacion/{path} /predicacion/index.html
+	}
+
 	file_server
 }
 
